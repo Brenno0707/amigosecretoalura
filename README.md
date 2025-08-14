@@ -74,8 +74,7 @@ Adicione mais estilos para animações ou efeitos visuais.
 Pode-se incluir uma lista de mensagens animadas ou som de notificação no sorteio.
 
 🔹 Captura de Tela
-
-(Você pode adicionar aqui um print da aplicação para ilustrar)
+<img width="1907" height="961" alt="image" src="https://github.com/user-attachments/assets/7a3b7ea4-3bbe-46e7-932e-511fdebab232" />
 
 🔹 Licença
 
